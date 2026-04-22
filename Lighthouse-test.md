@@ -93,6 +93,12 @@ Diagnostics:
 > animaties gebruiken transform en apacity in plaats van layour properties zoals top en left 
 
 
+### Verschillen
+
+De performance score op desktop is beter dan op mobile, op mobile moet de pagina heel lang laden. De LCP is op mobile 21,4 seconden en op desktop 4,5 seconden.
+Ze hebben op deze website geen responsive images gebruikt, waardoor er hele grote afbeeldingen op mobile worden geladen.
+Ook wordt er veel JavaScript gebruikt waar een mobiel apparaat langer over doet om uit te voeren. Op mobile duurt dit 2 seconden, terwijl het op desktop maar 0,6 seconden duurt.
+
 
 Mobile
 <img width="797" height="397" alt="image" src="https://github.com/user-attachments/assets/0b87915b-27ff-4479-a8db-d0a6d6b73d36" />
@@ -110,4 +116,3 @@ Desktop
 <img width="881" height="516" alt="image" src="https://github.com/user-attachments/assets/eae3211d-6141-4346-9f06-6384d6b22b65" />
 <img width="881" height="681" alt="image" src="https://github.com/user-attachments/assets/4bd4f161-aa18-4da5-a344-6f7f0879c016" />
 
-Bekijk de Diagnostics van het Lighthouse rapport en documenteer de (grote) verschillen met je Mobile test in je Wiki.
