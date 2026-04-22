@@ -1,21 +1,14 @@
-mobile
-<img width="1235" height="658" alt="image" src="https://github.com/user-attachments/assets/faf4f93d-8405-4631-b486-30400e619e1a" />
-<img width="1202" height="676" alt="image" src="https://github.com/user-attachments/assets/cb0580f7-87cf-4c99-9730-e0bed436a20d" />
-<img width="1186" height="313" alt="image" src="https://github.com/user-attachments/assets/d2624fff-5592-4fe7-a761-0e964438c791" />
-<img width="1203" height="598" alt="image" src="https://github.com/user-attachments/assets/7ac9598b-ed06-4973-8b7a-b27cb5c534fb" />
-<img width="1190" height="406" alt="image" src="https://github.com/user-attachments/assets/2f480323-dd63-4211-aa97-a2bc90703cf6" />
-<img width="1182" height="500" alt="image" src="https://github.com/user-attachments/assets/d85e2627-0051-484f-b084-549f584255d1" />
+### Bevindingen
 
+De resultaten zijn inderdaat grofweg hetzelfde bij de lighthouse test en de pagespeed test als er wel kleine verschillen zijn komt dat door andere netwerkomstandigheden op het moment van testen. Het grote verschil tussen de lab-data en de CrUX-data is dat Lighthouse een nep-situatie simuleert. Hij doet alsof je een slechte telefoon hebt met een trage 4G verbinding en geen cache. Daardoor komen er slechte scores uit, zoals een LCP van 21,4 seconden op mobile.
+De CrUX-data laat zien hoe echte gebruikers de site ervaren. Die hebben meestal een snellere telefoon, een betere verbinding en hebben de site al eens eerder bezocht waardoor dingen al gecached zijn. Daardoor is de LCP bij echte gebruikers maar 0,8 seconden, terwijl Lighthouse 21,4 seconden mat.
+Kortom: Lighthouse laat het slechtst mogelijke scenario zien, CrUX laat de werkelijke ervaring zien.
+
+
+mobile
+<img width="960" height="772" alt="image" src="https://github.com/user-attachments/assets/cc7fa9c4-8e53-4af4-bda7-2f6a5b44ca9e" />
+<img width="946" height="734" alt="image" src="https://github.com/user-attachments/assets/eec52504-0456-4756-868a-f5b703e5493f" />
 
 desktop
-<img width="1188" height="306" alt="image" src="https://github.com/user-attachments/assets/ebab6a0c-2dcc-41ad-ae56-75b90c90c7f2" />
-<img width="1186" height="412" alt="image" src="https://github.com/user-attachments/assets/f7ca03dd-ed8d-42ff-b494-af7f6ce7e993" />
-<img width="1187" height="668" alt="image" src="https://github.com/user-attachments/assets/788ff3e9-b606-47fc-afab-0c4de2e1d279" />
-<img width="1208" height="660" alt="image" src="https://github.com/user-attachments/assets/67e2db5b-c7b8-49d7-814d-b1cae4179c51" />
-<img width="1190" height="456" alt="image" src="https://github.com/user-attachments/assets/d2fcbc6d-be22-457f-a5de-4a8b23153fa6" />
-
-Aanpak
-
-    Ga naar https://pagespeed.web.dev/ en analyseer de site die je net ook getest hebt. Als het goed is, komen de Performance issues op Mobile en Desktop grofweg overeen met die van Lighthouse in je browser. PageSpeed Insights gebruikt namelijk ook Lighthouse voor deze tests.
-    Controleer of er (grote) verschillen zitten tussen je eerdere Mobile en Desktop tests en deze, en documenteer de bevindingen in je Wiki.
-    Als er data beschikbaar is in het Chrome User Experience Report, maak hiervan dan een screenshot, en zet deze ook in je Wiki (voor zowel Mobile als Desktop).
+<img width="960" height="772" alt="image" src="https://github.com/user-attachments/assets/74955e51-6b8e-45ad-b1c7-79a7bfcf0793" />
+<img width="947" height="743" alt="image" src="https://github.com/user-attachments/assets/9a12b9d5-a162-466d-941f-146c0be86803" />
