@@ -1,2 +1,12 @@
-<img width="1920" height="2140" alt="image" src="https://github.com/user-attachments/assets/a25be455-e532-4879-8e85-4c21b02685e2" />
-<img width="1920" height="4337" alt="image" src="https://github.com/user-attachments/assets/ae568b04-90d0-4069-b0d0-5e7e8bd042f6" />
+### WebPageTest
+
+
+## Largest Contentful Paint
+het grootste probleem zit hem hier. dat komt omdat er een hele grootte afbeelding word geladen. 
+
+
+Waterfall
+<img width="935" height="1748" alt="image" src="https://github.com/user-attachments/assets/62244ca5-a219-4ef3-b429-115e22a326ee" />
+
+Summary
+<img width="935" height="770" alt="image" src="https://github.com/user-attachments/assets/2d4c2332-e8d8-41f2-beb4-24034e39a071" />
